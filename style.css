@@ -1,0 +1,343 @@
+/* Dasar & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a; /* Warna Gelap Modern */
+    color: #f1f5f9;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.5s ease;
+    overflow-x: hidden;
+}
+
+/* Tema Terang (Light Mode) */
+body.light-theme {
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigasi */
+.nav-links {
+    padding: 20px;
+    text-align: center;
+}
+
+.nav-links a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f0abfc;
+    text-shadow: 0 0 8px #f0abfc;
+}
+
+/* Tombol Tema */
+#theme-toggle {
+    display: block;
+    margin: 10px auto;
+    background: transparent;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#theme-toggle:hover {
+    background: #38bdf8;
+    color: white;
+}
+
+/* Foto Profil */
+.bulat-tengah {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.4);
+    margin-bottom: 20px;
+}
+
+/* EFEK NEON NAMA */
+h1 {
+    font-size: 3.5rem;
+    letter-spacing: 4px;
+    color: #fff;
+    text-shadow: 0 0 10px #38bdf8, 0 0 20px #38bdf8, 0 0 40px #38bdf8;
+    min-height: 1.2em; /* Mencegah layout goyang saat mengetik */
+}
+
+/* Tabel Modern */
+table {
+    width: 100%;
+    margin: 40px 0;
+    border-collapse: collapse;
+    background: rgba(30, 41, 59, 0.5);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+body.light-theme table {
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 15px;
+}
+
+td {
+    padding: 20px;
+    text-align: left;
+}
+
+ul { list-style: none; }
+ul li::before { content: "⚡ "; color: #38bdf8; }
+
+/* Animasi Muncul (Fade In) */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s all ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #38bdf8, transparent);
+    margin: 30px 0;
+}
+
+footer { padding: 40px; text-align: center; color: #64748b; }
+
+/* --- PROJECT CARDS STYLE --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+    padding: 0 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05); /* Efek Kaca */
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efek saat Kursor lewat (Hover) */
+.card:hover {
+    transform: translateY(-10px);
+    background: rgba(56, 189, 248, 0.1);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.card ul {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+}
+
+.card ul li {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #cbd5e1;
+}
+
+/* Penyesuaian untuk Light Mode */
+body.light-theme .card {
+    background: #ffffff;
+    border-color: #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+body.light-theme .card h3 {
+    color: #0f172a;
+}
+
+body.light-theme .card ul li {
+    color: #475569;
+}
+
+/* --- STYLE KHUSUS GAME --- */
+.game-section {
+    text-align: center;
+    margin: 60px auto;
+    max-width: 700px;
+    padding: 0 20px;
+}
+
+.game-stats {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #38bdf8;
+    background: rgba(15, 23, 42, 0.5);
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+#game-container {
+    width: 100%;
+    height: 350px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 2px dashed #38bdf8;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    cursor: crosshair; /* Kursor jadi tanda plus */
+    backdrop-filter: blur(5px);
+}
+
+#target {
+    width: 45px;
+    height: 45px;
+    background: #38bdf8;
+    box-shadow: 0 0 20px #38bdf8, 0 0 40px rgba(56, 189, 248, 0.5);
+    border-radius: 10px;
+    position: absolute;
+    display: none;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+#target:active {
+    transform: scale(0.8); /* Efek membal saat diklik */
+}
+
+#start-game {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 12px 30px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 30px;
+    color: #0f172a;
+    font-weight: 800;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.6);
+    transition: 0.3s;
+}
+
+#start-game:hover {
+    background: #f0abfc;
+    box-shadow: 0 0 25px #f0abfc;
+    color: white;
+}
+
+/* Penyesuaian Light Mode */
+body.light-theme #game-container {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+/* --- CUSTOM NEON CURSOR --- */
+.cursor-glow {
+    width: 20px;
+    height: 20px;
+    background: #38bdf8;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none; /* Supaya kursor tidak menghalangi klik */
+    z-index: 9999;
+    mix-blend-mode: screen;
+    box-shadow: 0 0 15px #38bdf8, 0 0 30px #38bdf8;
+    transition: transform 0.1s ease-out;
+    display: none; /* Sembunyi di HP, muncul di Desktop via JS */
+}
+
+/* Hilangkan kursor asli saat di desktop agar pakai yang custom */
+@media (min-width: 768px) {
+    body {
+        cursor: none;
+    }
+    a, button, #target {
+        cursor: none;
+    }
+    .cursor-glow {
+        display: block;
+    }
+}
+
+/* --- SCROLL PROGRESS & BACK TO TOP --- */
+#scrollProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(to right, #38bdf8, #f0abfc);
+    z-index: 10001;
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none; /* Muncul lewat JS */
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #38bdf8;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background: #f0abfc;
+    box-shadow: 0 0 20px #f0abfc;
+    transform: scale(1.1);
+}
